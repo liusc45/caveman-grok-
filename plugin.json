@@ -1,0 +1,16 @@
+{
+  "name": "caveman",
+  "displayName": "Caveman Mode",
+  "version": "1.0.0",
+  "description": "Compressed caveman-speak responses: same technical quality, ~60-65% fewer output tokens in full mode. Skills for compression, commits, review, file-shrink, and persistent Obsidian memory.",
+  "author": {
+    "name": "liusc45",
+    "url": "https://github.com/liusc45"
+  },
+  "homepage": "https://github.com/liusc45/caveman-grok-",
+  "repository": "https://github.com/liusc45/caveman-grok-",
+  "license": "MIT",
+  "keywords": ["tokens", "compression", "brevity", "caveman", "memory", "obsidian"],
+  "skills": "./skills/",
+  "agents": "./agents/"
+}
